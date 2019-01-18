@@ -13,5 +13,5 @@ TBD.
 
 ## Resources
 Slack - [https://swaggen.slack.com](swaggen.slack.com)
-
+Slack - [https://www.youtube.com/channel/UCUXhgrm7Uxji7AAR-ui3wBg](Channel link)
 Outreach Youtube - [https://www.youtube.com/channel/UCUXhgrm7Uxji7AAR-ui3wBg](Channel link)
