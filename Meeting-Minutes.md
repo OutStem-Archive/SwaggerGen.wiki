@@ -45,7 +45,9 @@ The problem is documentation gets stale quickly; how can we minimize that proble
 ## Follow-Up
 * Weekly meetings on Friday at 14:30 with client
 
-# 19 January 2019 - Full Team
+# 19 January 2019 
+Full Team
+
 ## Tasks
 * A: Develop unit tests showing capability of gathering data from existing annotations (specific solution)
 * B: Develop unit tests showing capability of gathering data from new annotations (general solution)
