@@ -1,1 +1,3 @@
-# Swaggen Wiki
+# Swaggen
+
+## Objective
