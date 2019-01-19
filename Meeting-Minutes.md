@@ -1,7 +1,7 @@
 # 18 January 2019 
 Full Team with Client
 
-## Problem Space:
+## Problem Space
 * Java server with many endpoints
 * Distributed system
 * Frontend developers need documentation
