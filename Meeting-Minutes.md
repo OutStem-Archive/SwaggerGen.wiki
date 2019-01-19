@@ -1,0 +1,58 @@
+# 18 January 2019 
+Full Team with Client
+
+## Problem Space:
+* Java server with many endpoints
+* Distributed system
+* Frontend developers need documentation
+
+## Suggested Solution
+* Swagger may be a solution to this
+* Need a way to easily create Swagger files
+* A custom Maven plugin would be ideal
+* Add plugin to pom
+* Swagger file (YAML) gets generated
+
+## Suggested Tasks
+* Determine what is the minimum data that needs to be collected (already have a suggested list)
+* Determine what is the minimum annotation/fields needed to collect this data
+* Determine what data can be collected from existing code/annotations
+
+## Additional Tools and Details
+* Maven archetype for plugins
+* Figure out which lifecycle to generate Swagger on
+* Can configurations be used to simplify annotations?
+* Swagger documentation tools: Swagger-UI (paid), Pretty-Swagger (free)
+
+## Targets
+* End of Term: minimum viable product (a set of usable annotations for the client's existing codebase)
+* End of week: Simple research/AB testing for potential solutions (listed below)
+
+## Potential Solutions
+* Specific: Minimal new annotations, most data collected from existing OSGI annotations
+* General: A set of new annotations capable of collecting all data regardless of code implementation or frameworks used
+
+## Vision
+The problem is documentation gets stale quickly; how can we minimize that problem?
+
+## Roles
+* Project lead - Alexander (familiar with existing system and client)
+
+## Process
+* 2 week sprints
+* Client meetings midway through and at end of sprint
+
+## Follow-Up
+* Weekly meetings on Friday at 14:30 with client
+
+# 19 January 2019 - Full Team
+## Tasks
+* A: Develop unit tests showing capability of gathering data from existing annotations (specific solution)
+* B: Develop unit tests showing capability of gathering data from new annotations (general solution)
+* C: Perform further research on Maven plugins (and Swagger, time permitting)
+
+## Division
+* A: Alexander
+* B: William
+* C: Danny
+
