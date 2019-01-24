@@ -15,22 +15,23 @@ By mocking the structure of an OSGi endpoint, it was possible to test the annota
 
 `
 @SwaggerGeneratorEndpoint(
-	url="/base/endpoint",
-	method=MockHttpMethod.POST,
-	description="Serverlet Description",
-	headers={"Content-Type=application/json"},
-	body=ExampleBody.class,
-	responses= {
-		"200:OK:ExampleBodyOutput",
-		"400:Bad Request:ExampleError",
-		"403:Not Authorized" // No Response Body
-	},
-	scheme=MockHttpScheme.HTTP
-)
-protected static final void doPost(MockSlingServerletRequest request, MockSlingServerletResponse resp) {
-	// Implementation not important.
-}
+		url="/base/endpoint",
+		method=MockHttpMethod.POST,
+		description="Serverlet Description",
+		headers={"Content-Type=application/json"},
+		body=ExampleBody.class,
+		responses= {
+			"200:OK:ExampleBodyOutput",
+			"400:Bad Request:ExampleError",
+			"403:Not Authorized" // No Response Body
+		},
+		scheme=MockHttpScheme.HTTP
+	)
+	protected static final void doPost(MockSlingServerletRequest request, MockSlingServerletResponse resp) {
+		// Implementation not important.
+	}
 `
+
 ## Resource Object
 
 This is an example of a resource object. This object will ideally existing in the form of a JSON/XML serilizer/deserializer, but may need to be created for documentation only. These classes specify the form of the body of the call and the response.
