@@ -14,7 +14,27 @@ https://docs.oracle.com/javase/8/docs/api/java/lang/reflect/Method.html
 By mocking the structure of an OSGi endpoint, it was possible to test the annotations without having to implement one. The annotation usage can be seen here.
 
 `
-@SwaggerGeneratorEndpoint(
+package endpoint;
+import annotation.SwaggerGeneratorEndpoint;
+import constant.Constants;
+import constant.MockHttpMethod;
+import constant.MockHttpScheme;
+import resource.ExampleBody;
+import service.MockComponent;
+import service.MockOSGiAnnotations;
+import service.MockService;
+import service.MockSlingServerletRequest;
+import service.MockSlingServerletResponse;
+
+@MockComponent(service=MockService.class,
+property = {
+	Constants.SERVICE_DESCRIPTION + "Serverlet Description",
+	MockOSGiAnnotations.ServletMethods + "=" + MockHttpMethod.POST,
+	MockOSGiAnnotations.ServletPaths + "=/base/endpoint"
+})
+public class MockOsgiEndpoint {
+
+	@SwaggerGeneratorEndpoint(
 		url="/base/endpoint",
 		method=MockHttpMethod.POST,
 		description="Serverlet Description",
@@ -30,6 +50,7 @@ By mocking the structure of an OSGi endpoint, it was possible to test the annota
 	protected static final void doPost(MockSlingServerletRequest request, MockSlingServerletResponse resp) {
 		// Implementation not important.
 	}
+}
 `
 
 ## Resource Object
