@@ -20,8 +20,8 @@ By mocking the structure of an OSGi endpoint, it was possible to test the annota
 	headers={"Content-Type=application/json"},
 	body=ExampleBody.class,
 	responses= {
-		"200:OK:ExampleBodyOutput",
-		"400:Bad Request:ExampleError",
+		"200:OK:" + Constants.RESOURCES + "ExampleBodyOutput",
+		"400:Bad Request",
 		"403:Not Authorized" // No Response Body
 	},
 	scheme=MockHttpScheme.HTTP
@@ -76,35 +76,77 @@ class BlankClass {
 Finally, we have the method that will implement the functionality of the annotation. Later this method will loop through all classes that have a another annotation, but for the purposes to the research, a class name is simply passed in.
 
 ```
+package generator;
+
+import java.lang.reflect.Field;
+import java.lang.reflect.Method;
+
+import annotation.SwaggerBody;
+import annotation.SwaggerGeneratorEndpoint;
+
 public class SwaggerGenerator {
 
 	public static void generateSwagger(String className) throws ClassNotFoundException {
 		Class<?> klass = Class.forName(className);
-		System.out.println(klass.getName());
 		Method[] methodes = klass.getDeclaredMethods();
 		for (Method method : methodes) {
 			SwaggerGeneratorEndpoint annotation = method.getAnnotation(SwaggerGeneratorEndpoint.class);
-			if(annotation != null) {
+			if (annotation != null) {
 				System.out.println("-- Parsing new annotated method: " + method.getName() + " --");
 				printField("URL", annotation.url());
 				printField("Method", annotation.method());
 				printField("Summary", annotation.description());
 				printListField("Headers", annotation.headers());
-				printField("Body", annotation.body().getName());
-				printListField("Responses", annotation.responses());
+				generateBody(annotation.body().getName());
+				generaterResponses(annotation.responses());
 				printListField("Parameters", annotation.responses());
-				printField("Body", annotation.scheme());
+				printField("Scheme", annotation.scheme());
 			}
 		}
 	}
-	
+
+	private static void generateBody(String bodyClass) throws ClassNotFoundException {
+		generateBody(bodyClass, "");
+	}
+
+	private static void generateBody(String bodyClass, String justify) throws ClassNotFoundException {
+		System.out.println(justify + "Body:");
+		Class<?> klass = Class.forName(bodyClass);
+		Field[] fields = klass.getFields();
+		for (Field field : fields) {
+			SwaggerBody annotation = field.getAnnotation(SwaggerBody.class);
+			if (annotation != null) {
+				printField(
+						("".contentEquals(annotation.value()) ? field.getName() : annotation.value()), 
+						field.getType().getTypeName(),
+						justify + "\t");
+			}
+		}
+	}
+
+	private static void generaterResponses(String[] bodies) throws ClassNotFoundException {
+		System.out.println("Responses:");
+		for (String body : bodies) {
+			String[] bodyTokens = body.split(":");
+			printField("Status Code", bodyTokens[0], "\t");
+			printField("Description", bodyTokens[1], "\t");
+			if (bodyTokens.length == 3) {
+				generateBody(bodyTokens[2], "\t");
+			}
+		}
+	}
+
 	private static void printField(String field, String value) {
 		System.out.println(field + ": " + (value != null ? value : "null"));
 	}
-	
+
+	private static void printField(String field, String value, String justify) {
+		System.out.println(justify + field + ": " + (value != null ? value : "null"));
+	}
+
 	private static void printListField(String field, String[] values) {
 		System.out.println(field + ":");
-		for(String value : values) {
+		for (String value : values) {
 			System.out.println("\t" + value);
 		}
 	}
@@ -113,23 +155,30 @@ public class SwaggerGenerator {
 
 The main method calls `generateSwagger("SwaggerGeneratorEndpoint")` and this is the printed result:
 ```
-endpoint.MockOsgiEndpoint
 -- Parsing new annotated method: doPost --
 URL: /base/endpoint
 Method: POST
 Summary: Serverlet Description
 Headers:
 	Content-Type=application/json
-Body: resource.ExampleBody
+Body:
+	body_1: java.lang.String
+	body2: java.lang.String
+	body3: resource.ExampleNested
 Responses:
-	200:OK:ExampleBodyOutput
-	400:Bad Request:ExampleError
-	403:Not Authorized
+	Status Code: 200
+	Description: OK
+	Body:
+		body_1: java.lang.String
+		body2: java.lang.String
+		body3: resource.ExampleNested
+	Status Code: 400
+	Description: Bad Request
+	Status Code: 403
+	Description: Not Authorized
 Parameters:
-	200:OK:ExampleBodyOutput
-	400:Bad Request:ExampleError
+	200:OK:resource.ExampleBodyOutput
+	400:Bad Request
 	403:Not Authorized
-Body: HTTP
+Scheme: HTTP
 ```
-
-In this result, the body is not being printed. This part still needs to be implemented.
