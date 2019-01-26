@@ -58,3 +58,42 @@ Full Team
 * B: William
 * C: Danny
 
+# 25 January 2019 
+Full Team with Client
+
+## Result of AB Testing
+Decided to use custom annotations because OSGi changes radically between versions.
+
+## Result of Research
+* ASM - Java bytecode library may be a useful tool if reflections is insufficient
+* Danny has better understanding of Maven plugins, needs to be written down
+
+## Standard
+* Annotation Standard is in development
+* Working model:
+@SwaggerGen(
+  url = "url"
+  method = "POST/GET/PUT/DELETE"
+  headers = {"key=description"}
+  queryParam = {"key=description"}
+  body = "json.scheme" (alt. Body.class)
+  responses = {int}
+  responseBody = "json.scheme" (alt. Body.class)
+)
+
+## Possible Features
+* Fail Build if annotation validation fails
+
+## Targets
+* Have a simple annotation parser capable of reading the proposed standard by next week.
+
+# 26 January 2019
+Alexander and William
+
+## Tasks
+* A: Perform further research on maven plugins with regards to annotations
+* B: Develop the annotation parser mentioned in January 25th meeting.
+
+## Division
+* A: Alexander
+* B: William
