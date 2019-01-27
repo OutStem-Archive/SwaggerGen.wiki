@@ -1,3 +1,9 @@
+## User stories
+- As a user, I want to generate API documentation with minimal impact to the way I work.
+- As a user, I want to find all of the necessary information about the services my server can provide me in one convenient location.
+- As a user, I don't want to input the same information twice.
+- As a manager, I want the capacity to require fully documented servlets for a successful build.
+
 ## Custom Annotations
 The SwagGen will use a standard format to work with the servlet classes used by Outreach. Each endpoint method (SELECT, GET, PUT, POST) provided by the API will follow a standard format (this is tentative):
 
