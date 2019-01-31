@@ -93,7 +93,9 @@ Alexander and William
 ## Tasks
 * A: Perform further research on maven plugins with regards to annotations
 * B: Develop the annotation parser mentioned in January 25th meeting.
+* C: Develop schema parser to extract properties & types
 
 ## Division
 * A: Alexander
 * B: William
+* C: Danny
