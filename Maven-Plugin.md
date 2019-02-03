@@ -3,6 +3,15 @@ Maven is the most commonly used dependency manager for Java development. It's pu
 
 It can also be used to perform certain operations during the compilation, building or testing of a code base. By example, there is a javadoc plugin which is used to require javadoc documentation to be written for all methods.
 
+## Definitions
+
+groupId	
+* This is the group ID for the plugin, and should match the common prefix to the packages used by the mojos 
+artifactId	
+* This is the name of the plugin version	This is the version of the plugin packaging (This should be set to "maven-plugin")
+dependencies	 
+* A dependency must be declared to the Maven Plugin Tools API to resolve "AbstractMojo" and related classes
 
 ## References:
 about - https://maven.apache.org/what-is-maven.html
+plugins - https://maven.apache.org/guides/plugin/guide-java-plugin-development.html
