@@ -101,12 +101,28 @@ Alexander and William
 * C: Danny
 
 # 3 February 2019
-Full Team
+Full Team and client
+
+## Testings standards & architecture
+to be updated.
 
 ## Tasks:
 * C: Generating request body from the JSON schema (using JsonSchema2Pojo library). This will be integrated within Williams code 
 * B: Modify his java project to be a maven project and create pull request
-* A: Finish groundwork in relation to maven plugin, update wiki and set up Travis on Williams code
+* A: Finish groundwork in relation to maven plugin, and set up Travis on Williams code
+
+## Division
+* A: Alexander
+* B: William
+* C: Danny
+
+# 2 February 2019
+Full Team
+
+## Tasks:
+* C: see previous meeting minutes
+* B: see previous meeting minutes
+* A: Update wiki 
 
 ## Division
 * A: Alexander
