@@ -100,29 +100,46 @@ Alexander and William
 * B: William
 * C: Danny
 
-# 3 February 2019
+# 1 February 2019
 Full Team and client
 
+## Open Issue Solutions
+* JSON Schema reader: Schema2POJO library suggested
+* Making project open soon, so update README file
+* POJO to YAML: look for library
+
+## Next Issues
+* Add CI
+* Add OWASP vunerability detection (level 8)
+* Documentation and Architecture
+
 ## Testings standards & architecture
-to be updated.
+* Minimum 2 tests: 1 passing, 1 failing per function
+
+## Build Strategy
+* Build Plugin/Application project
+  * Check for JavaDocs
+  * Run Unit Tests
+* Build Sample/Test project
+* Assert YAML exists and is correct
 
 ## Tasks:
-* C: Generating request body from the JSON schema (using JsonSchema2Pojo library). This will be integrated within Williams code 
+* A: Generating request body from the JSON schema (using JsonSchema2Pojo library). This will be integrated within Williams code 
 * B: Modify his java project to be a maven project and create pull request
-* A: Finish groundwork in relation to maven plugin, and set up Travis on Williams code
+* C: Finish groundwork in relation to maven plugin, and set up Travis on Williams code
 
 ## Division
-* A: Alexander
+* C: Alexander
 * B: William
-* C: Danny
+* A: Danny
 
 # 2 February 2019
 Full Team
 
 ## Tasks:
-* C: see previous meeting minutes
-* B: see previous meeting minutes
 * A: Update wiki 
+* B: see previous meeting minutes
+* C: see previous meeting minutes
 
 ## Division
 * A: Alexander
