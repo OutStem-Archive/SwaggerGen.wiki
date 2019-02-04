@@ -2,7 +2,7 @@
 We have created a custom set of Java annotations and using Reflection within Java. 
 
 ## Class Diagram
-![class diagram img](https://files.slack.com/files-pri/TFBFYPULU-FFWQVPNPL/image.png)
+![class diagram img](https://i.imgur.com/M7SmyHQ.png)
 
 ## Package Diagram
-![package diagram img](https://files.slack.com/files-pri/TFBFYPULU-FFW38JD96/image.png)
+![package diagram img](https://i.imgur.com/JiQ5QLl.png)
