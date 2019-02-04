@@ -5,14 +5,11 @@ It can also be used to perform certain operations during the compilation, buildi
 
 ## Definitions
 
-groupId	
-* This is the group ID for the plugin, and should match the common prefix to the packages used by the mojos 
-
-artifactId	
-* This is the name of the plugin version	This is the version of the plugin packaging (This should be set to "maven-plugin")
-
-dependencies	 
-* A dependency must be declared to the Maven Plugin Tools API to resolve "AbstractMojo" and related classes
+groupId:	This is the group ID for the plugin, and should match the common prefix to the packages used by the mojos
+artifactId:	This is the name of the plugin
+version:	This is the version of the plugin
+packaging:	This should be set to "maven-plugin"
+dependencies:	A dependency must be declared to the Maven Plugin Tools API to resolve "AbstractMojo" and related classes
 
 ## References:
 about - https://maven.apache.org/what-is-maven.html
