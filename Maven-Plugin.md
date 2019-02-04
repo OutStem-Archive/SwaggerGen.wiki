@@ -6,7 +6,7 @@ It can also be used to perform certain operations during the compilation, buildi
 ## Definitions
 The following properties are the most common in maven config files (pom.xml).
 
-**groupId**:	This is the group ID for the plugin, and should match the common prefix to the packages used by the mojos
+**groupId**:	This is the group ID for the plugin, and should match the common prefix to the packages used by the mojos 
 
 **artifactId**:	This is the name of the plugin
 
