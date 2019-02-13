@@ -16,7 +16,7 @@ Swagger (OpenAPI) is an open-source specification that allows to describe an API
 
 Swagger definitions are JSON or YAML files that can both human and machine readable. An sample Swagger file is as follows:
 
-`  swagger: "2.0"
+```  swagger: "2.0"
   info: 
     version: "1.0.0"
     title: "Swagger Petstore"
@@ -60,7 +60,8 @@ Swagger definitions are JSON or YAML files that can both human and machine reada
         name: 
           type: "string"
         tag: 
-          type: "string"`
+          type: "string"
+```
 
 ### Metadata & API info
 
