@@ -16,8 +16,9 @@ Swagger (OpenAPI) is an open-source specification that allows to describe an API
 
 Swagger definitions are JSON or YAML files that can both human and machine readable. An sample Swagger file is as follows:
 
-```  swagger: "2.0"
-  info: 
+```  
+swagger: "2.0"
+info: 
     version: "1.0.0"
     title: "Swagger Petstore"
     description: "A sample API that uses a petstore as an example to demonstrate features in the swagger-2.0 specification"
@@ -26,15 +27,15 @@ Swagger definitions are JSON or YAML files that can both human and machine reada
       name: "Swagger API Team"
     license: 
       name: "MIT"
-  host: "petstore.swagger.io"
-  basePath: "/api"
-  schemes: 
+host: "petstore.swagger.io"
+basePath: "/api"
+schemes: 
     - "http"
-  consumes: 
+consumes: 
     - "application/json"
-  produces: 
+produces: 
     - "application/json"
-  paths: 
+paths: 
     /pets: 
       get: 
         description: "Returns all pets from the system that the user has access to"
@@ -47,7 +48,7 @@ Swagger definitions are JSON or YAML files that can both human and machine reada
               type: "array"
               items: 
                 $ref: "#/definitions/Pet"
-  definitions: 
+definitions: 
     Pet: 
       type: "object"
       required: 
