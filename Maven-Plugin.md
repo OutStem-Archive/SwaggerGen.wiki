@@ -18,4 +18,5 @@ The following properties are the most common in maven config files (pom.xml).
 
 ## References:
 about - https://maven.apache.org/what-is-maven.html
+
 plugins - https://maven.apache.org/guides/plugin/guide-java-plugin-development.html
