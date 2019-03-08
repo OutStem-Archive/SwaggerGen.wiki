@@ -17,6 +17,6 @@ The following properties are the most common in maven config files (pom.xml).
 **dependencies**:	A dependency must be declared to the Maven Plugin Tools API to resolve "AbstractMojo" and related classes
 
 ## References:
-about - https://maven.apache.org/what-is-maven.html
-
-plugins - https://maven.apache.org/guides/plugin/guide-java-plugin-development.html
+* [About](https://maven.apache.org/what-is-maven.html)
+* [Plugins](https://maven.apache.org/guides/plugin/guide-java-plugin-development.html)
+* [Dev Tools](https://github.com/ifedorenko/com.ifedorenko.m2e.mavendev/blob/master/README.md)
