@@ -36,3 +36,6 @@ class BlankClass {
 ## Annotation Implementation
 
 Finally, we have the method that will implement the functionality of the annotation. This method is implemented as any other method would be, however will likely make heavy use of Java's reflections library. This method will access the information provided in an instance of an annotation via the interface defined earlier. This method must be called explicitly.
+
+# Other Links
+[SwaggerGen Annotation Usage](https://github.com/AES-Outreach/SwaggerGen/wiki/SwaggerGen-Annotation-Usage)
