@@ -145,3 +145,22 @@ Full Team
 * A: Alexander
 * B: William
 * C: Danny
+
+**Note**: after that date, meetings were being directly ticketed onto our [Waffle board](https://waffle.io/AES-Outreach/SwaggerGen). Here's a recap of the missing minutes.
+
+# 8 February 2019
+Full Team
+
+## Tasks:
+* A: Using Jackson & Java POJO to generate object representing body of expected request coming to the endpoint
+* B: Integrate Swagger Path object generator within Maven plugin
+* C: Additional repo setup & cleanup
+
+## Division
+* A: Alexander
+* B: William
+* C: Danny
+
+*no meeting following week due to work being done on existing tickets*
+
+*no meeting during reading week* 
