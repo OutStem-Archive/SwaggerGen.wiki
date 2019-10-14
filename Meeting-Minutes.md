@@ -164,3 +164,34 @@ Full Team
 *no meeting following week due to work being done on existing tickets*
 
 *no meeting during reading week* 
+
+# 11 September 2019 
+Full Team with Client
+
+## Tasks
+Create webpage - Danny
+Add response bodies the annotation - William & Alex
+
+# 25 September 2019
+Full Team with Client
+
+## Review
+Webpage mostly done
+Response bodies partially done, still require some maven work
+Several new tasks identified to simplify response bodies
+
+## Tasks
+Finish webpage - Danny
+Finish Response bodies - Alex
+Start Simplifying response bodies - William
+
+# 9 October 2019
+Full Team
+
+## Review
+Webpage finished
+Response bodies still having issues with maven
+
+## Tasks
+Finish Response bodies - Alex
+Continue with improvements - William & Danny
